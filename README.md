@@ -99,4 +99,12 @@ leetcode-solutions in dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
 <!---LeetCode Topics End-->
