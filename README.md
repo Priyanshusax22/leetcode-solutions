@@ -36,6 +36,7 @@ leetcode-solutions in dsa
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1201-ugly-number-iii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [3360-stone-removal-game](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
@@ -63,6 +64,7 @@ leetcode-solutions in dsa
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1201-ugly-number-iii/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -72,6 +74,7 @@ leetcode-solutions in dsa
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1201-ugly-number-iii/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Rolling Hash
 | Problem Name | Difficulty |
@@ -110,4 +113,24 @@ leetcode-solutions in dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1201-ugly-number-iii/) | Medium |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
