@@ -16,6 +16,7 @@ leetcode-solutions in dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
+| [1202-smallest-string-with-swaps](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -27,6 +28,7 @@ leetcode-solutions in dsa
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
@@ -69,6 +71,7 @@ leetcode-solutions in dsa
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Binary Search
@@ -100,6 +103,7 @@ leetcode-solutions in dsa
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -108,6 +112,7 @@ leetcode-solutions in dsa
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -133,4 +138,12 @@ leetcode-solutions in dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1201-ugly-number-iii/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 <!---LeetCode Topics End-->
