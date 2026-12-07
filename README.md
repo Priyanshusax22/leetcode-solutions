@@ -99,6 +99,7 @@ leetcode-solutions in dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3360-stone-removal-game](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -150,6 +151,7 @@ leetcode-solutions in dsa
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -180,4 +182,8 @@ leetcode-solutions in dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 <!---LeetCode Topics End-->
