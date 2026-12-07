@@ -7,6 +7,7 @@ leetcode-solutions in dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
@@ -101,6 +102,7 @@ leetcode-solutions in dsa
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Sorting
@@ -147,6 +149,7 @@ leetcode-solutions in dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
