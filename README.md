@@ -36,6 +36,7 @@ leetcode-solutions in dsa
 | [1357-apply-discount-every-n-orders](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3934-smallest-unique-subarray/) | Hard |
@@ -81,6 +82,7 @@ leetcode-solutions in dsa
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3934-smallest-unique-subarray](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Binary Search
@@ -103,6 +105,7 @@ leetcode-solutions in dsa
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Greedy
