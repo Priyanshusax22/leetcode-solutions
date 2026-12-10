@@ -44,6 +44,7 @@ leetcode-solutions in dsa
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0002-add-two-numbers/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1201-ugly-number-iii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [3360-stone-removal-game](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
@@ -195,4 +196,12 @@ leetcode-solutions in dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0002-add-two-numbers/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0002-add-two-numbers/) | Medium |
 <!---LeetCode Topics End-->
