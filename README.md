@@ -162,6 +162,7 @@ leetcode-solutions in dsa
 | [2301-match-substring-after-replacement](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -179,6 +180,7 @@ leetcode-solutions in dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
 | ------- | ------- |
