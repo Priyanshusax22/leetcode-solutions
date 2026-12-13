@@ -162,6 +162,7 @@ leetcode-solutions in dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
