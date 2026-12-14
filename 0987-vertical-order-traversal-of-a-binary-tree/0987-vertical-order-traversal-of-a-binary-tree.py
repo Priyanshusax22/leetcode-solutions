@@ -4,25 +4,24 @@
 #         self.val = val
 #         self.left = left
 #         self.right = right
-from collections import deque
 
 class Solution:
     def verticalTraversal(self, root: TreeNode | None) -> list[list[int]]:
         if not root:
             return []
 
-        Q = deque([(root, 0, 0)])
+        stack = ([(root, 0, 0)])
         A = []
 
-        while Q:
-            node, row, col = Q.popleft()
+        while stack:
+            node, row, col = stack.pop()
             A.append((col, row, node.val))
 
             if node.left:
-                Q.append((node.left, row + 1, col - 1))
+                stack.append((node.left, row + 1, col - 1))
 
             if node.right:
-                Q.append((node.right, row + 1, col + 1))
+                stack.append((node.right, row + 1, col + 1))
 
         A.sort()
 
