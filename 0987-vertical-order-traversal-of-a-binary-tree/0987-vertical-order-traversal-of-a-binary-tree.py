@@ -7,21 +7,14 @@
 
 class Solution:
     def verticalTraversal(self, root: TreeNode | None) -> list[list[int]]:
-        if not root:
-            return []
-
-        stack = ([(root, 0, 0)])
         A = []
-
-        while stack:
-            node, row, col = stack.pop()
+        def f(node, row, col):
+            if not node:
+                return
             A.append((col, row, node.val))
-
-            if node.left:
-                stack.append((node.left, row + 1, col - 1))
-
-            if node.right:
-                stack.append((node.right, row + 1, col + 1))
+            f(node.left, row+1, col-1)
+            f(node.right, row+1, col+1)
+        f(root, 0, 0)
 
         A.sort()
 
