@@ -17,6 +17,7 @@ leetcode-solutions in dsa
 | [0099-recover-binary-search-tree](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
+| [0617-merge-two-binary-trees](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -24,6 +25,7 @@ leetcode-solutions in dsa
 | [0099-recover-binary-search-tree](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
+| [0617-merge-two-binary-trees](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -35,6 +37,7 @@ leetcode-solutions in dsa
 | [0099-recover-binary-search-tree](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
+| [0617-merge-two-binary-trees](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## DP on Trees
 | Problem Name | Difficulty |
@@ -190,6 +193,7 @@ leetcode-solutions in dsa
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0617-merge-two-binary-trees](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
