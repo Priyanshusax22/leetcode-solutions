@@ -70,6 +70,7 @@ leetcode-solutions in dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0002-add-two-numbers/) | Medium |
+| [0319-bulb-switcher](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1201-ugly-number-iii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [3360-stone-removal-game](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
@@ -279,4 +280,8 @@ leetcode-solutions in dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
