@@ -28,6 +28,7 @@ leetcode-solutions in dsa
 | [0124-binary-tree-maximum-path-sum](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0617-merge-two-binary-trees](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -71,6 +72,7 @@ leetcode-solutions in dsa
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0002-add-two-numbers/) | Medium |
 | [0319-bulb-switcher](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1201-ugly-number-iii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [3360-stone-removal-game](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
@@ -207,6 +209,7 @@ leetcode-solutions in dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0617-merge-two-binary-trees](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -284,4 +287,8 @@ leetcode-solutions in dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Priyanshusax22/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 <!---LeetCode Topics End-->
